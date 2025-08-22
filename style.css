@@ -1,0 +1,54 @@
+body{
+    font-family:fantasy;
+    background-color: lightsalmon;
+    text-align: center;
+}
+h1{
+    color:black;
+
+}
+#task{
+    padding: 10px;
+    width: 200px;
+    border:2px solid saddlebrown ;
+    border-radius: 5px;
+}
+button{
+font-family: fantasy;
+   padding: 12px; 
+   background-color:blue;
+  color: black; 
+  border-radius: 5px;
+  margin-left: 3px;
+  width: 55px;
+  transition: 2s;
+}
+button:hover{
+ background-color: aqua;
+}
+ul{
+    margin: auto;
+    margin-top: 20px;
+    list-style-position:inside;
+    max-width:300px ;
+}
+li{
+    background-color:aqua;
+   padding:8px ; 
+   margin-top: 8px;
+   border-radius: 7px;
+   text-align: center;
+
+   transition: 2s ;
+}
+li:hover{
+    background-color:blue;
+}
+.X{
+    background-color: red;
+    font-family: fantasy;
+    margin-left: 150px;
+}
+.X:hover{
+    background-color: red;
+}
